@@ -1,0 +1,1 @@
+Employers value the knowledge, habits, and behaviors that help employees do their jobs safely, ethically, and collaboratively. This course introduces all 22 Virginia Workplace Readiness Skills across four weeks.
